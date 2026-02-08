@@ -1,0 +1,14 @@
+2026/02/08-19:35:11.652 35c0 Reusing MANIFEST C:\Users\USER\Documents\BOTWA\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/08-19:35:11.652 35c0 Recovering log #74
+2026/02/08-19:35:11.659 35c0 Reusing old log C:\Users\USER\Documents\BOTWA\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000074.log 
+2026/02/08-19:35:36.686 4ca8 Level-0 table #80: started
+2026/02/08-19:35:36.710 4ca8 Level-0 table #80: 1317953 bytes OK
+2026/02/08-19:35:36.711 4ca8 Delete type=0 #74
+2026/02/08-19:35:36.713 4ca8 Compacting 1@1 + 2@2 files
+2026/02/08-19:35:36.775 4ca8 Generated table #81@1: 76786 keys, 2263183 bytes
+2026/02/08-19:35:36.804 4ca8 Generated table #82@1: 31405 keys, 1981027 bytes
+2026/02/08-19:35:36.804 4ca8 Compacted 1@1 + 2@2 files => 4244210 bytes
+2026/02/08-19:35:36.804 4ca8 compacted to: files[ 0 0 2 0 0 0 0 ]
+2026/02/08-19:35:36.804 4ca8 Delete type=2 #76
+2026/02/08-19:35:36.804 4ca8 Delete type=2 #77
+2026/02/08-19:35:36.804 4ca8 Delete type=2 #80

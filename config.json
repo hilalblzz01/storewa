@@ -1,0 +1,24 @@
+{
+  "superAdmins": [
+    "6285283864902",
+    "6283809158363"
+  ],
+  "admins": [
+    {
+      "name": "ADMIN GIG",
+      "phone": "6283809158363"
+    },
+    {
+      "name": "ADMIN BOOST",
+      "phone": "6281234567890"
+    }
+  ],
+  "owner": {
+    "name": "OWNER",
+    "phone": "6283809158363"
+  },
+  "antiLink": {
+    "enabled": true,
+    "whitelist": []
+  }
+}
