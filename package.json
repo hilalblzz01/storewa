@@ -1,17 +1,20 @@
 {
   "name": "botwa",
   "version": "1.0.0",
-  "description": "",
-  "main": "bot.js",
+  "description": "WhatsApp Bot Baileys",
+  "main": "main.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node main.js",
+    "install-bot": "npm install @whiskeysockets/baileys qrcode-terminal pino fs-extra"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
     "qrcode-terminal": "^0.12.0",
-    "whatsapp-web.js": "^1.34.6"
+    "pino": "^8.21.0",
+    "fs-extra": "^11.2.0"
   }
 }
