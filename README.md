@@ -16,8 +16,23 @@ Pastikan perangkat sudah terinstall komponen berikut:
 
 ## 🚀 Panduan Instalasi
 
-Jalankan perintah berikut satu per satu di Terminal:
+1. git clone https://github.com/hilalblzz01/storewa
+2. cd storewa
+3. npm install
+4. node main.js
 
-### 1. Clone Repositori
-```bash
-git clone [https://github.com/hilalblzz01/storewa](https://github.com/hilalblzz01/storewa)
+---
+
+## 📲 Cara Menghubungkan
+
+1. Tunggu hingga muncul QR Code di layar terminal.
+2. Buka WhatsApp di HP.
+3. Masuk ke menu Perangkat Tertaut.
+4. Pilih Tautkan Perangkat.
+5. Scan QR Code yang muncul di terminal.
+6. Bot akan aktif setelah muncul status Connected.
+
+---
+
+**Kontribusi**
+Silakan hubungi owner jika ada kendala atau ingin melakukan pengembangan fitur lebih lanjut.
