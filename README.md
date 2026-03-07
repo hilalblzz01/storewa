@@ -1,24 +1,23 @@
 # 📦 WhatsApp Store Bot
 
-Bot otomatisasi WhatsApp untuk manajemen toko, layanan pelanggan, atau transaksi digital. Dibuat dengan Node.js untuk kemudahan kustomisasi.
+Bot otomatisasi WhatsApp untuk manajemen toko dan transaksi digital. Dibuat menggunakan Node.js untuk memudahkan proses manajemen bisnis secara otomatis.
 
 ---
 
 ## 🛠️ Persyaratan Sistem
 
-Sebelum menjalankan script ini, pastikan kamu sudah menginstal:
-* **Node.js** (Versi 16.x atau yang lebih baru)
-* **NPM** (Biasanya terikut saat instal Node.js)
-* **Git** (Untuk melakukan clone repositori)
-* **WhatsApp** di HP (Untuk proses scan QR Code)
+Pastikan perangkat sudah terinstall komponen berikut:
+* Node.js Versi 16.x atau yang lebih baru
+* NPM Pengelola paket Node.js
+* Git Untuk mengunduh repositori
+* WhatsApp di HP untuk proses scan QR Code
 
 ---
 
 ## 🚀 Panduan Instalasi
 
-Ikuti langkah-langkah berikut di Terminal atau Command Prompt kamu:
+Jalankan perintah berikut satu per satu di Terminal:
 
-### 1. Ambil Source Code
-Salin repositori ini ke penyimpanan lokal:
+### 1. Clone Repositori
 ```bash
 git clone [https://github.com/hilalblzz01/storewa](https://github.com/hilalblzz01/storewa)
